@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+    .main a
+    {
+    text-decoration: none;
+    padding: -40px;
+    
+    }
+body{
+    background-color: #eaf6ff;
+}
+    .main
+    {
+    border: 2px solid;
+    margin-left: 800px;
+    margin-right: 900px;
+    padding-left: 20px;
+    font-size: 25px;
+    padding-bottom: 30px;
+    background-color: #fff8e7;
+    width: 700px;
+    border-radius: 20px;
+    }
+
+    .name
+    {
+    padding: 10px 10px;
+    }
+
+    .tel
+    {
+    padding: 10px 10px;
+    }
+
+    .email
+    {
+    padding: 10px 10px;
+    }
+
+    .num
+    {
+    padding: 10px 10px;
+    }
+
+    .items
+    {
+    padding: 10px 10px;
+    }
+
+    .add
+    {
+    padding: 10px 10px;
+    }
+    
+    .sub
+    {
+    font-size: 25px;
+    border-radius: 20px;
+    }
+     
+    .sec1 
+    {
+    padding-bottom: 20px;
+    padding: 0px;
+            display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    }
+    .sec1 a{
+        text-decoration: none;
+        
+    }
+    .input{
+        padding: 40px 200px 0 0;
+        font-size: 25px;
+        background-color: #f8f8f8;
+    }
+    button{
+        margin: 0 0 0 170px;
+        padding: 15px 30px;
+        background-color: #2563eb;
+        color: aliceblue;
+    }
+    button:hover{
+        background-color: #1d4ed8;
+    }
+    textarea{font-size: 25px;}
+    </style>
+</head>
+<body>
+    <div class="main">
+        <form action="https://formspree.io/f/mdklbjzw" method="post">
+    <h1>ONLINE OREDER <br>AVAILABLE</h1>
+    <label for="name" >Name</label><br>
+    <input class="input" type="text" class="name" name="name" required><br><br>
+
+    <label for="phone">Contact</label><br>
+    <input class="input"  type="tel" class="tel" name="phone" required><br><br>
+
+    <label for="email">Email</label><br>
+    <input class="input"  type="email" class="email" name="email" required><br><br>
+
+    Enter the order<br>
+    <textarea name="items" class="items" required></textarea><br><br>
+    
+    <label for="number">Enter the Quantity</label><br>
+    <input type="number" class="num" name="number" required><br><br>
+
+
+    Enter the text<br>
+    <textarea name="address" class="add" required></textarea>
+
+
+    <p>You can check the list of <br>
+        items from the menu.<br>
+         </p>
+        <div class="sec1">
+        <a href="menu2.html"> Menu</a>
+        <a href="menu.html">dishes</a>
+        <a href="coffee3.html">Coffee</a>
+        <a href="beer3.html">Alchol</a>
+        <br>
+        </div>
+
+    <button type="submit" class="sub">Submit</button>
+    </form>
+</div>
+</body>
+</html>

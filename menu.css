@@ -1,0 +1,57 @@
+#sec {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+#sec1 {
+  flex: 1;
+}
+
+#sec2 {
+  flex: 1;
+  text-align: left;
+  margin-left: 50px;
+}
+
+body {
+  background-color: #141414;
+  background-image: url(menuBG.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: aliceblue;
+  margin: 400px;
+  padding: 100px;
+  box-shadow: 0 0 50px black;
+  border-radius: 50px;
+}
+
+img {
+  border-radius: 50px;
+}
+
+h1 {
+  color: #9AFF9D;
+}
+h2{
+  color: #F1E8A6;
+}
+
+.sub button{
+  border-radius: 20px;
+  padding: 10px 10px;
+  font-size: 20px;
+  background-color: rgb(93, 7, 7);
+  
+  
+}
+
+.sub button:hover{
+  transform: scale(1.2);
+}
+
+.sub a{
+  transition: 0.3s;
+  text-decoration: none;
+  color: antiquewhite;
+}

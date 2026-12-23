@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body{background-image: url(featureBG.jpg);
+    position: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-left: 40%;
+    background-color: black;
+    }
+
+    .send
+    {
+    border-radius: 10px;
+    background-color:bisque;
+    color:bisque;
+    padding:20px;
+    transition:0.3s;
+    font-size: 30px;
+
+    }
+
+    .send:hover{
+        transform: scale(1.2);
+    }
+
+    .name{padding: 10px;}
+
+    .email{padding: 10px;}
+
+    .tel{padding: 10px;}
+
+    .date{padding: 10px;}
+
+    .time{padding: 10px;}
+
+    .num{padding: 10px;}
+
+    .sec{height: 900px;
+    width: 550px;
+border: 2px solid;
+background-color: bisque;
+border-radius: 10px;
+font-size: 30px;
+}
+
+h1{color: bisque;}
+
+.send a{
+    text-decoration: none;
+    color: rgb(227, 150, 51);
+}    
+
+    </style>
+</head>
+<body>
+    <center>
+        <h1>Taste of Spice Reservation Form</h1>
+    <div class="sec">
+    Name<br>
+    <label for="name"></label>
+    <input type="name" class="name" name="name"  required style="background: transparent; background-color: rgb(225, 193, 137);">  <br><br>
+    
+    Email<br>
+    <label for="email"></label>
+    <input type="email" class="email" name="email" required style="background: transparent; background-color: rgb(225, 193, 137);"><br><br> 
+
+
+    phone<br>
+    <label for="mobile"></label>
+    <input type="tel" class="tel" name="mobile"   required style="background: transparent; background-color: rgb(225, 193, 137);"><br><br>
+
+    Reservation Date<br>
+    <label for="Reservation"></label>
+    <input type="date" class="date" name="reservation" placeholder="MM/DD/YYYY"  required style="background: transparent; background-color: rgb(225, 193, 137);"><br><br>
+
+    Reservation time<br>
+    <label for="reservation"></label>
+    <input type="time" class="time" name="reservation" placeholder="HH-MM "   required style="background: transparent; background-color: rgb(225, 193, 137);"><br><br>
+
+    How many person will you be with?<br>
+    <label for="number"></label>
+    <input type="number" class="num" name="number" placeholder=""  required style="background: transparent; background-color: rgb(225, 193, 137);"><br><br>
+
+    Notes<br>
+    <textarea name="text" class="text" style="width: 200px; height: 70px; background: transparent; background-color: rgb(225, 193, 137);" placeholder="" ></textarea><br><br>
+    <button type="send" class="send" ><a href="reservation1.html">SEND</a></button>
+
+    </div>
+    </center>
+    
+
+
+
+
+
+</body>
+</html>
